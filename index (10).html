@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>FANDMARI WEB STORE</title>
+<meta name="claude:search" content="Toko online jasa pembuatan website bertema biru es anime. Pilih paket website untuk jual beli akun, kelas, atau pribadi, hubungi lewat WhatsApp dan Instagram, dan ada menu bantuan jika terjadi error.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#eaf3ff;--card:#fff;--tx:#0e2a52;--mut:#4d6a94;--ac:#2f6df6;--ac2:#6fb1ff;--bd:#cfe0fb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081426;--card:#10223f;--tx:#e6f0ff;--mut:#9db8e0;--bd:#1f3a66}}
+:root[data-theme="dark"]{--bg:#081426;--card:#10223f;--tx:#e6f0ff;--mut:#9db8e0;--bd:#1f3a66}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))}
+header{display:flex;align-items:center;gap:10px;padding:12px 16px;background:linear-gradient(90deg,#1f4fd8,#4c9bff);color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.logo{width:38px;height:38px;flex:none}
+header b{letter-spacing:.08em;font-size:15px}header small{display:block;opacity:.85;font-size:11px}
+.hero{position:relative;height:210px;background:#1d3f8f url(foto.webp) center 30%/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,var(--bg))}
+.hero div{position:absolute;left:16px;right:16px;bottom:14px;z-index:1}
+.hero h1{margin:0;font-size:24px}.hero p{margin:4px 0 0;color:var(--mut);font-size:14px}
+main{padding:8px 16px;max-width:640px;margin:auto}
+section{display:none}section.on{display:block}
+h2{font-size:18px;margin:14px 0 10px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0 0 10px;color:var(--mut);font-size:14px}
+.price{font-size:22px;font-weight:700;color:var(--ac)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.btn{display:inline-block;background:linear-gradient(90deg,#2f6df6,#5aa8ff);color:#fff;text-decoration:none;border:0;border-radius:10px;padding:10px 16px;font-weight:600;font-size:14px;cursor:pointer}
+.btn.o{background:none;color:var(--ac);border:1px solid var(--ac)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}details p{color:var(--mut);font-size:14px;margin:8px 0 0}
+:root{--gl:rgba(255,255,255,.32);--gb:rgba(255,255,255,.65)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--gl:rgba(20,40,76,.38);--gb:rgba(140,180,255,.28)}}
+:root[data-theme="dark"]{--gl:rgba(20,40,76,.38);--gb:rgba(140,180,255,.28)}
+nav{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:480px;margin:auto;display:flex;gap:4px;padding:6px;border-radius:30px;background:var(--gl);border:1px solid var(--gb);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);box-shadow:0 10px 30px rgba(20,60,150,.28),inset 0 1px 0 rgba(255,255,255,.7);z-index:6}
+nav button{flex:1;border:0;background:none;color:var(--tx);padding:12px 0;font-size:14px;font-weight:600;cursor:pointer;border-radius:24px;transition:color .25s;position:relative;z-index:1}
+nav button.on{color:var(--ac)}
+.pill{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:24px;background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(120,175,255,.5));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 4px 14px rgba(47,109,246,.3);transition:left .5s cubic-bezier(.34,1.45,.5,1),width .5s cubic-bezier(.34,1.45,.5,1),transform .25s;z-index:0}.pill.mv{transform:scale(1.06,.92)}
+.md{position:fixed;inset:0;z-index:12;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,15,40,.55)}.md.on{display:flex}
+.mc{width:100%;max-width:380px;border-radius:24px;padding:20px;background:var(--card);border:1px solid var(--gb);box-shadow:0 20px 50px rgba(10,40,120,.35);text-align:center}
+.mc h3{margin:0 0 4px;font-size:16px}.mc p{color:var(--mut);font-size:14px;margin:10px 0 6px}
+.num{font-size:24px;font-weight:700;letter-spacing:.06em;color:var(--ac);margin:4px 0 10px}
+.mc .btn{display:block;width:100%;text-align:center;margin-top:10px}
+.burger{margin-left:auto;width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.2);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;padding:0}
+.burger i{display:block;width:20px;height:2px;background:#fff;border-radius:2px}
+.ov{position:fixed;inset:0;background:rgba(5,15,40,.45);opacity:0;pointer-events:none;transition:.25s;z-index:8}.ov.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(330px,88%);transform:translateX(105%);transition:.3s;z-index:9;padding:calc(18px + env(safe-area-inset-top,0px)) 18px 18px;background:var(--gl);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);border-left:1px solid var(--gb);overflow-y:auto}.dr.on{transform:none}
+.dr h2{margin-top:0}.dr label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+.dr input{width:100%;padding:11px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:15px}
+.dr .btn{width:100%;margin-top:12px;text-align:center}.msg{font-size:13px;margin-top:8px;color:#d33}.ok{color:#17a05a}
+.nf{margin-top:16px;font-size:13px;color:var(--mut)}.nf div{padding:6px 0;border-top:1px solid var(--bd)}
+#toast{position:fixed;left:16px;right:16px;top:calc(66px + env(safe-area-inset-top,0px));max-width:420px;margin:auto;padding:12px 14px;border-radius:18px;font-size:13px;background:var(--gl);border:1px solid var(--gb);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);box-shadow:0 8px 24px rgba(20,60,150,.25);transform:translateY(-140%);transition:.4s;z-index:7}#toast.on{transform:none}
+.sb{text-align:center}.sb .pad{width:100%;padding:14px;border-radius:14px;border:1px solid var(--gb);background:linear-gradient(135deg,rgba(255,255,255,.7),rgba(120,175,255,.45));color:var(--ac);font-weight:700;font-size:15px;cursor:pointer}
+.sb .bar{height:6px;border-radius:6px;background:var(--bd);margin:12px 0 8px;overflow:hidden}.sb .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f6df6,#6fb1ff)}
+.sb .tm{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}.sb label{font-size:13px;color:var(--mut)}
+.warn{border:1px solid var(--ac);border-radius:14px;padding:12px 14px;margin:6px 0 12px;font-size:14px;font-weight:600;text-align:center;background:var(--card)}
+</style></head><body>
+<header><svg class="logo" viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#bcdcff"/></linearGradient></defs><path d="M24 3l17 9v14c0 10-8 17-17 19C15 43 7 36 7 26V12z" fill="url(#g)"/><path d="M16 15h16v5H21v4h9v5h-9v7h-5z" fill="#2f6df6"/></svg><div><b>FANDMARI WEB STORE</b><small>Jasa pembuatan website</small></div><button class="burger" id="bg" aria-label="Menu member"><i></i><i></i><i></i></button></header>
+<div id="toast"></div><div class="ov" id="ov"></div>
+<aside class="dr" id="dr"><div id="lg"><h2>Login Member</h2><p style="color:var(--mut);font-size:14px;margin:0">Login hanya untuk member langganan yang sudah membeli paket Rp100k.</p><label>Username</label><input id="u" autocomplete="username"><label>Kode member</label><input id="k" type="password" autocomplete="current-password"><button class="btn" id="lb">Masuk</button><div class="msg" id="lm"></div><a class="btn o" id="bm" style="margin-top:14px">Beli langganan Rp100k</a></div><div id="mb" style="display:none"><h2>Area Member</h2><p id="wl" class="ok"></p><p style="color:var(--mut);font-size:14px">Langganan aktif. Hubungi admin untuk layanan dan update website kamu.</p><a class="btn" id="ba">Hubungi Admin</a><button class="btn o" id="lo">Keluar</button></div><div class="nf"><b>Notifikasi terbaru</b><div id="nl">Belum ada.</div></div></aside>
+<div class="hero"><div><h1>Punya website sendiri, cepat dan rapi</h1><p>Pilih paket, lalu pesan langsung lewat WhatsApp.</p></div></div>
+<main>
+<section id="store" class="on"><h2>Store</h2>
+<div class="card"><h3>Website jual beli akun / DLL</h3><p>Cocok untuk toko akun game, produk digital, dan sejenisnya.</p><div class="row"><span class="price">Rp100k</span><a class="btn" data-o="Website jual beli akun/DLL (100k)">Pesan</a></div></div>
+<div class="card"><h3>Website untuk kelas</h3><p>Untuk jadwal, info, dan kebutuhan kelas.</p><div class="row"><span class="price">Rp89k</span><a class="btn" data-o="Website untuk kelas (89k)">Pesan</a></div></div>
+<div class="card"><h3>Website untuk pribadi</h3><p>Profil dan portofolio pribadi.</p><div class="row"><span class="price">Rp98k</span><a class="btn" data-o="Website untuk pribadi (98k)">Pesan</a></div></div>
+<audio autoplay loop id="au" preload="auto" src="sound.mp3"></audio>
+<div class="warn">Harga sudah sesuai dengan nama domain ya</div>
+</section>
+<section id="sosmed"><h2>Sosmed</h2>
+<div class="card"><h3>WhatsApp</h3><p>083171509351</p><a class="btn" data-o="Halo, saya mau tanya soal website">Chat WhatsApp</a></div>
+<div class="card"><h3>Instagram</h3><p>@fandmaribocs</p><a class="btn" href="https://instagram.com/fandmaribocs" target="_blank" rel="noopener">Buka Instagram</a></div>
+</section>
+<section id="bantuan"><h2>Bantuan</h2>
+<p style="color:var(--mut);font-size:14px">Ada kendala saat klik tombol atau terjadi error? Cek jawaban di bawah.</p>
+<details><summary>Tombol Pesan tidak bisa diklik</summary><p>Muat ulang halaman, pastikan koneksi internet stabil, lalu coba lagi.</p></details>
+<details><summary>WhatsApp tidak terbuka</summary><p>Pastikan aplikasi WhatsApp terpasang, atau hubungi nomor 083171509351 secara manual.</p></details>
+<details><summary>Halaman error atau tampil kosong</summary><p>Coba buka lewat browser lain seperti Chrome, atau hapus cache browser.</p></details>
+<div class="card" style="margin-top:14px"><h3>Masih bermasalah?</h3><p>Kirim laporan langsung ke admin.</p><a class="btn" data-o="Halo admin, saya mengalami kendala/error di website">Lapor ke Admin</a></div>
+</section>
+</main>
+<div class="md" id="md"><div class="mc"><h3 id="mt"></h3><div class="price" id="mp"></div><p>Silakan transfer ke nomor:</p><div class="num">083171509351</div><button class="btn o" id="cp">Salin nomor</button><p><b>Jika tidak percaya, langsung chat admin ya.</b></p><a class="btn" id="c1">Chat Admin</a><a class="btn o" id="c2">Sudah transfer, konfirmasi ke admin</a><button class="btn o" id="mx">Tutup</button></div></div>
+<nav><span class="pill" id="pl"></span><button class="on" data-t="store">Store</button><button data-t="sosmed">Sosmed</button><button data-t="bantuan">Bantuan</button></nav>
+<script>
+var N="6283171509351";
+document.querySelectorAll("[data-o]").forEach(function(a){var m=a.dataset.o;a.href="https://wa.me/"+N+"?text="+encodeURIComponent(m.indexOf("(")>0?"Halo, saya mau pesan: "+m:m);a.target="_blank";a.rel="noopener"});
+document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){document.querySelectorAll("nav button,section").forEach(function(e){e.classList.remove("on")});b.classList.add("on");document.getElementById(b.dataset.t).classList.add("on");window.scrollTo(0,0)}});
+</script>
+<script>
+var CODES={"FM-1001":1,"FM-1002":1,"FM-1003":1};
+var $=function(i){return document.getElementById(i)};
+function op(v){$("dr").classList.toggle("on",v);$("ov").classList.toggle("on",v)}
+$("bg").onclick=function(){op(true)};$("ov").onclick=function(){op(false)};
+$("bm").href="https://wa.me/"+N+"?text="+encodeURIComponent("Halo, saya mau beli langganan member (100k)");$("bm").target="_blank";
+$("ba").href="https://wa.me/"+N+"?text="+encodeURIComponent("Halo admin, saya member langganan");$("ba").target="_blank";
+function show(n){$("lg").style.display=n?"none":"";$("mb").style.display=n?"":"none";if(n)$("wl").textContent="Selamat datang, "+n+"!"}
+var S=null;try{S=localStorage.getItem("fm_user")}catch(e){}
+show(S);
+$("lb").onclick=function(){var u=$("u").value.trim(),k=$("k").value.trim().toUpperCase();var m=$("lm");
+if(!u||!k){m.className="msg";m.textContent="Isi username dan kode member.";return}
+if(CODES[k]){try{localStorage.setItem("fm_user",u)}catch(e){}show(u)}else{m.className="msg";m.textContent="Kode tidak valid. Kode member diberikan admin setelah pembelian Rp100k."}};
+$("lo").onclick=function(){try{localStorage.removeItem("fm_user")}catch(e){}$("k").value="";show(null)};
+var NM=["Rani","Dimas","Putri","Bagas","Salsa","Rizky","Nadia","Fajar","Citra","Aldi","Maya","Rendi"],PK=["Website jual beli akun/DLL","Website untuk kelas","Website untuk pribadi","Langganan Member"],lg=[];
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function notif(){var t=pick(NM)+"*** memilih paket "+pick(PK);lg.unshift(t);lg=lg.slice(0,5);
+$("nl").innerHTML=lg.map(function(x){return"<div>"+x+"</div>"}).join("");
+var e=$("toast");e.textContent=t;e.classList.add("on");setTimeout(function(){e.classList.remove("on")},4000);setTimeout(notif,9000+Math.random()*6000)}
+setTimeout(notif,3500);
+function mvPill(b,anim){var p=$("pl");if(!anim){p.style.transition="none"}else{p.classList.add("mv");setTimeout(function(){p.classList.remove("mv")},260)}p.style.left=b.offsetLeft+"px";p.style.width=b.offsetWidth+"px";if(!anim){void p.offsetWidth;p.style.transition=""}}
+function cur(){return document.querySelector("nav button.on")}
+document.querySelectorAll("nav button").forEach(function(b){b.addEventListener("click",function(){mvPill(b,true)})});
+window.addEventListener("resize",function(){mvPill(cur(),false)});window.addEventListener("load",function(){mvPill(cur(),false)});mvPill(cur(),false);
+var OD="083171509351";
+document.querySelectorAll("#store a[data-o]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();
+var d=a.dataset.o,i=d.indexOf(" ("),nm=d.slice(0,i),pr="Rp"+d.slice(i+2,-1);
+$("mt").textContent=nm;$("mp").textContent=pr;$("cp").textContent="Salin nomor";
+$("c1").href="https://wa.me/"+N+"?text="+encodeURIComponent("Halo admin, saya mau pesan: "+nm+" ("+pr+"). Benar transfer ke "+OD+"?");
+$("c2").href="https://wa.me/"+N+"?text="+encodeURIComponent("Halo admin, saya sudah transfer "+pr+" ke "+OD+" untuk: "+nm);
+$("c1").target=$("c2").target="_blank";$("md").classList.add("on")})});
+$("mx").onclick=function(){$("md").classList.remove("on")};
+$("md").onclick=function(e){if(e.target===this)this.classList.remove("on")};
+$("cp").onclick=function(){var b=this;try{navigator.clipboard.writeText(OD).then(function(){b.textContent="Nomor tersalin"},function(){b.textContent="Salin manual nomor di atas"})}catch(e){b.textContent="Salin manual nomor di atas"}};
+</script><script>
+(function(){var a=document.getElementById("au");a.loop=true;
+var ev=["pointerup","touchend","click","keydown"];
+function go(){var p=a.play();if(p&&p.catch)p.catch(function(){})}
+function rm(){ev.forEach(function(e){window.removeEventListener(e,go,true)})}
+a.addEventListener("playing",rm);
+ev.forEach(function(e){window.addEventListener(e,go,true)});
+go();window.addEventListener("load",go)})();
+</script></body></html>
